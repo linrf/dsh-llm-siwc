@@ -18,7 +18,7 @@ import { Context } from '@deepseek-ai/cordis'
 import z from '@deepseek-ai/schemastery'
 import { LlmAdapter } from '@deepseek-ai/dsh-llm'
 import { credentialKey, type CredentialKey } from '@deepseek-ai/dsh-credentials'
-import { CommandDefinitionId } from '@deepseek-ai/dsh-commands/brand'
+import { CommandDefinitionId } from '@deepseek-ai/dsh-commands'
 import { join } from 'node:path'
 import { appendFileSync } from 'node:fs'
 
